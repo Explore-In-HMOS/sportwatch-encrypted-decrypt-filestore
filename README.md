@@ -22,7 +22,7 @@ This app is a demonstration of RSA encryption and decryption on HarmonyOS. It in
 
 ## Stack
 
-- **Language**: JavaScript (Huawei LiteWearable)
+- **Language**: JavaScript (Huawei SportWatch)
 - **Tools**: Huawei DevEco Studio IDE 5.1.1.840
 - **Libraries**:
   - [`@system.file`](https://developer.huawei.com/consumer/en/doc/harmonyos-references/js-apis-system-storage)
